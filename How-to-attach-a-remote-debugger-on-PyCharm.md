@@ -17,3 +17,8 @@ Tells you how to attach a debugger on a running python process
 |Working directory|$PATH/ai-sports/venv/bin|
 
 Notes: Replace `$PATH` with the absolute path to venv
+
+# Usage
+1. When running the code, press the bug icon on the top-right corner of the screen
+2. Ensure that you have breakpoints
+3. When the breakpoint is executed, ensure that the game is paused
