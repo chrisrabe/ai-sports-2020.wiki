@@ -40,3 +40,6 @@ git merge develop
 git push
 # go to the branches and create a PR
 ```
+
+## Fixing Conflicts
+When fixing conflicts, ensure that there's no `<==== HEAD` anywhere in your code. If `__pycache__` folders are causing conflicts, you can just delete them.
